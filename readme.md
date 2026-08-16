@@ -41,11 +41,11 @@ Program Output
 
 Add your screenshots inside the screenshots folder and update the paths below.
 
-![Program Output 1](screenshots/output1.png)
+![Program Output 1]("C:\Users\PC\OneDrive\Desktop\python_10-11\Screenshot 2026-06-16 112255.png")
 
-![Program Output 2](screenshots/output2.png)
+![Program Output 2]("C:\Users\PC\OneDrive\Desktop\python_10-11\Screenshot 2026-06-16 112255.png")
 
-![Pattern Printing](screenshots/pattern_output.png)
+![Pattern Printing]("C:\Users\PC\OneDrive\Desktop\python_10-11\Screenshot 2026-06-16 112255.png")
 🎥 Project Demo Video
 
 Upload your project demo video to YouTube or LinkedIn and add the link below:
